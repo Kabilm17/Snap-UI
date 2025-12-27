@@ -1,0 +1,187 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui, sans-serif;
+}
+
+body{
+  background:#fffc00;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.app{
+  width:90%;
+  height:85vh;
+  background:#fff;
+  display:flex;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+/* Sidebar */
+.sidebar{
+  width:280px;
+  background:#fafafa;
+  border-right:1px solid #ddd;
+}
+
+.sidebar-header{
+  padding:12px;
+}
+
+.sidebar-header input{
+  width:100%;
+  padding:8px 12px;
+  border-radius:20px;
+  border:1px solid #ddd;
+  outline:none;
+}
+
+.chat-list{
+  list-style:none;
+}
+
+.chat-list li{
+  display:flex;
+  gap:10px;
+  padding:12px;
+  cursor:pointer;
+}
+
+.chat-list li.active{
+  background:#eee;
+}
+
+.chat-list img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+
+.chat-list h4{
+  font-size:14px;
+}
+
+.chat-list span{
+  font-size:12px;
+  color:#777;
+}
+
+/* Chat Area */
+.chat{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+
+.chat-header{
+  padding:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #ddd;
+}
+
+.chat-header .user{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.chat-header img{
+  border-radius:50%;
+}
+
+.chat-header button{
+  border:none;
+  background:#eee;
+  padding:6px;
+  border-radius:50%;
+  cursor:pointer;
+}
+
+/* Messages */
+.chat-body{
+  flex:1;
+  padding:16px;
+  overflow-y:auto;
+}
+
+.label{
+  font-size:11px;
+  font-weight:600;
+  color:#666;
+  margin:10px 0 4px;
+}
+
+.msg{
+  max-width:65%;
+  padding:10px 14px;
+  border-radius:16px;
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.msg.left{
+  background:#ffffff;
+}
+
+.msg.right{
+  background:#ffffff;
+  margin-left:auto;
+}
+
+.msg.image img{
+  width:120px;
+  border-radius:12px;
+}
+
+.status{
+  font-size:12px;
+  color:#999;
+  margin-top:8px;
+}
+
+/* Input */
+.chat-input{
+  padding:10px;
+  display:flex;
+  gap:10px;
+  border-top:1px solid #ddd;
+}
+
+.chat-input input{
+  flex:1;
+  border-radius:20px;
+  border:1px solid #ddd;
+  padding:10px 14px;
+  outline:none;
+}
+
+.chat-input button{
+  border:none;
+  background:#cdcca2;
+  padding:10px 14px;
+  border-radius:50%;
+  cursor:pointer;
+}
+
+.my-profile{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:14px;
+  border-bottom:1px solid #ddd;
+}
+
+.my-profile img{
+  width: 23px;
+  height: 23px;
+  border-radius:50%;
+  border:2px solid #fffc00;
+}
+
